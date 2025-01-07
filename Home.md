@@ -1,3 +1,4 @@
 # 削除くんのホームページ
 削除くんのホームページのWikiです
 ## 目次
+[変更履歴](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog)
