@@ -9,7 +9,7 @@
 ## **ホームページ**
 ### **Ver.4.7.0**
 ###修正点
-1. 全てのページをDotgothic16に
+1. VideoVoltとEcho以外全てのページをDotgothic16に
 ***
 ## **Echo**
 ### **Ver.1.5.0**
