@@ -5,7 +5,7 @@
 ### **Echo**<最新:1.5.0>
 [Ver.1.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150)
 ### **SAKUZYO-DOS**<最新:1.45>
-Ver.1.45
+[Ver.1.45](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver145)
 ***
 ## **ホームページ**
 無し
