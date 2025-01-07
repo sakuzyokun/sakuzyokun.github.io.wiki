@@ -1,13 +1,15 @@
 ## **目次**
-### **ホームページ**<最新:4.6.5>
-無し
+### **ホームページ**<最新:4.7.0>
+[Ver.4.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/woki/changelog#ver470)
 ### **Echo**<最新:1.5.0>
 [Ver.1.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150)
 ### **SAKUZYO-DOS**<最新:1.45>
 [Ver.1.45](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver145)
 ***
 ## **ホームページ**
-無し
+### **Ver.4.7.0**
+###修正点
+1. 全てのページをDotgothic16に
 ***
 ## **Echo**
 ### **Ver.1.5.0**
