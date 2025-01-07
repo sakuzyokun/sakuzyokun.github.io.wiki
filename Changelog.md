@@ -10,5 +10,6 @@
 botに「モード変更」、「モード」、「mo-dohenkou」、「mo-dohennkou」、「mo-do」、「mode」、「modechange」と言うとモードを変更
 ***
 ## **SAKUZYO-DOS**
+### **Ver.1.45**
 ### 修正点
 1. コマンドを間違えたときに表示するメッセージが英語になっている修正
