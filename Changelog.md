@@ -1,6 +1,6 @@
 ## **目次**
 ### **ホームページ**<最新:4.7.0>
-[Ver.4.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/woki/Changelog#ver470)
+[Ver.4.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver470)
 ### **Echo**<最新:1.5.0>
 [Ver.1.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150)
 ### **SAKUZYO-DOS**<最新:1.45>
