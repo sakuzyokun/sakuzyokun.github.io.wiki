@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:4.7.0>
+### **ホームページ**<最新:5.0.0>
+[Ver.5.0.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver500)
 [Ver.4.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver470)
 ### **Echo**<最新:1.5.0>
 [Ver.1.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150)
@@ -9,6 +10,11 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.0.0**
+2025/01/13
+### 新機能
+1. ウェブマニア図書館を追加！
+特大アプデでウェブマニアさんに関するウェブページを追加しました！
 ### **Ver.4.7.0**
 2025/01/08
 ### 修正点
