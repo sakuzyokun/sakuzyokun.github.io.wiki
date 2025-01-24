@@ -1,5 +1,6 @@
 ## **目次**
 ### **ホームページ**<最新:5.0.5>
+[Ver.5.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver510)
 [Ver.5.0.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver505)
 [Ver.5.0.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver500)
 [Ver.4.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver470)
@@ -11,6 +12,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.1.0**
+2025/01/23 ~ 2025/01/24
+1. ゲームにテトリスを追加
+ここだけの話
 ### **Ver.5.0.5**
 2025/01/22
 ### 新機能
