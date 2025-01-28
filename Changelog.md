@@ -1,5 +1,6 @@
 ## **目次**
 ### **ホームページ**<最新:5.0.5>
+[Ver.5.2.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver520)
 [Ver.5.1.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver515)
 [Ver.5.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver510)
 [Ver.5.0.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver505)
@@ -14,6 +15,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.2.0**
+2025/01/28
+1. Google検索、ロボットではありませんなどを追加
 ### **Ver.5.1.5**
 2025/01/27
 1. 計算機を改良
