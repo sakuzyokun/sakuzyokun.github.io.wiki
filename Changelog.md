@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.2.8>
+### **ホームページ**<最新:5.3.0>
+[Ver.5.3.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver530)
 [Ver.5.2.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver528)
 [Ver.5.2.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver525)
 [Ver.5.2.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver520)
@@ -17,6 +18,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.3.0**
+2025/01/31
+1. ページ内検索の候補を追加
 ### **Ver.5.2.8**
 2025/01/30
 1. windowsxpインストール…エラーがたくさん出るサイト…いろいろページを追加
