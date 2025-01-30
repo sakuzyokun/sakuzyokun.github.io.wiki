@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.2.5>
+### **ホームページ**<最新:5.2.8>
+[Ver.5.2.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver528)
 [Ver.5.2.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver525)
 [Ver.5.2.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver520)
 [Ver.5.1.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver515)
@@ -16,6 +17,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.2.8**
+2025/01/30
+1. windowsxpインストール…エラーがたくさん出るサイト…いろいろページを追加
 ### **Ver.5.2.5**
 2025/01/29
 1. AIに作って貰ったものの作品を更新
