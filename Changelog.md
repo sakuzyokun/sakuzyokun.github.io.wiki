@@ -22,7 +22,8 @@
 ## **ホームページ**
 ### **Ver.5.3.5**
 2025/02/03
-1. Windows98 WindowsXP Windows7のエミュレーターを98.css XP.css 7.cssで作成
+1. Windows98 WindowsXP Windows7のエミュレーターを98.css XP.css 7.cssで作成  
+名前を指定して実行はwinverのみ使用できます
 ### **Ver.5.3.3**
 2025/02/02
 1. メッセージボックス作成の種類を追加
