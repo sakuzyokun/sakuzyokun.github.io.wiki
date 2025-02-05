@@ -1,5 +1,6 @@
 ## **目次**
 ### **ホームページ**<最新:5.4.0>
+[Ver.5.4.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver545)
 [Ver.5.4.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver540)
 [Ver.5.3.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver535)
 [Ver.5.3.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver533)
@@ -21,6 +22,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.4.5**
+2025/02/05
+1. windows11のプログラムをLaaouatniさんが作ったものに変更
 ### **Ver.5.4.0**
 2025/02/04
 1. Windows98,XP,7のエミュレーターのアップデート
