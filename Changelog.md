@@ -27,6 +27,7 @@
 2025/02/06
 1. Macintosh 漢字talk7を追加
 2. MacOS Sequoiaを追加
+3. AIに作ってもらったものに黒板まとめなどを追加
 ### **Ver.5.4.5**
 2025/02/05
 1. windows11のプログラムをLaaouatniさんが作ったものに変更
