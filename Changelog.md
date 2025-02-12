@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.5.5>
+### **ホームページ**<最新:5.5.6>
+[Ver.5.5.6](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver556)
 [Ver.5.5.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver555)
 [Ver.5.5.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver553)
 [Ver.5.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver550)
@@ -25,6 +26,8 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.5.6**
+1. 時計に無駄な機能（2進数、2038年問題）を追加
 ### **Ver.5.5.5**
 2025/02/10
 1. ダークモード、ライトモード、写真モードを追加[beta] (index.htmlのみ)
