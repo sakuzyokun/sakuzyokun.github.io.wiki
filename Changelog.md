@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.5.6>
+### **ホームページ**<最新:5.5.8>
+[Ver.5.5.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver558)
 [Ver.5.5.6](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver556)
 [Ver.5.5.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver555)
 [Ver.5.5.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver553)
@@ -26,6 +27,8 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.5.8**
+1. 時計やカレンダーなどを改良
 ### **Ver.5.5.6**
 1. 時計に無駄な機能（2進数、2038年問題）を追加
 ### **Ver.5.5.5**
