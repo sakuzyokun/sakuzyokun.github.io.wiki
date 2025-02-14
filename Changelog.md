@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.5.8>
+### **ホームページ**<最新:5.6.0>
+[Ver.5.6.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver560)
 [Ver.5.5.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver558)
 [Ver.5.5.6](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver556)
 [Ver.5.5.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver555)
@@ -27,6 +28,7 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.6.0**
 ### **Ver.5.5.8**
 2025/02/13
 1. 時計やカレンダーなどを改良
