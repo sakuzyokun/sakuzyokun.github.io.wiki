@@ -30,7 +30,7 @@
 ## **ホームページ**
 ### **Ver.5.6.0*
 2025/02/14
-1. Amasanを追加
+1. Amasanを追加（これがジョークだってわかる方のみアクセスしてください）https://sakuzyokun.github.io/Amasan/Amasan
 2. EchoにAmasanを追加
 ### **Ver.5.5.8**
 2025/02/13
