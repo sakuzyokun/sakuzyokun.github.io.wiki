@@ -28,7 +28,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
-### **Ver.5.6.0**
+### **Ver.5.6.0*
+2025/02/14
+1. Amasanを追加
+2. EchoにAmasanを追加
 ### **Ver.5.5.8**
 2025/02/13
 1. 時計やカレンダーなどを改良
