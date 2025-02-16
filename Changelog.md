@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.6.0>
+### **ホームページ**<最新:5.6.3>
+[Ver.5.6.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver563)
 [Ver.5.6.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver560)
 [Ver.5.5.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver558)
 [Ver.5.5.6](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver556)
@@ -28,7 +29,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
-### **Ver.5.6.0*
+### **Ver.5.6.3**
+2025/02/16
+1. 右クリックメニューを追加[bata] (index.htmlのみ)
+### **Ver.5.6.0**
 2025/02/14
 1. Amasanを追加（これがジョークだってわかる方のみアクセスしてください）https://sakuzyokun.github.io/Amasan/Amasan
 2. EchoにAmasanを追加
