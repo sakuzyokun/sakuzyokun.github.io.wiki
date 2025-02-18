@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.6.3>
+### **ホームページ**<最新:5.6.5>
+[Ver.5.6.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver565)
 [Ver.5.6.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver563)
 [Ver.5.6.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver560)
 [Ver.5.5.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver558)
@@ -20,7 +21,8 @@
 [Ver.5.0.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver505)
 [Ver.5.0.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver500)
 [Ver.4.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver470)
-### **Echo**<最新:1.5.0>
+### **Echo**<最新:1.5.5>
+[Ver.1.5.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver560)
 [Ver.1.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150)
 ### **SAKUZYO-DOS**<最新:1.45>
 [Ver.1.50](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150-1)
@@ -29,6 +31,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.6.5**
+2025/02/18
+1. hexと0101がcss外れてたので変更
+2. Amasanのカートが計算できるように変更
 ### **Ver.5.6.3**
 2025/02/16
 1. 右クリックメニューを追加[bata] (index.htmlのみ)
