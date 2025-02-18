@@ -35,6 +35,7 @@
 2025/02/18
 1. hexと0101がcss外れてたので変更
 2. Amasanのカートが計算できるように変更
+3. Minecraftを追加 引用:https://codesandbox.io/p/sandbox/minecraft-16f81
 ### **Ver.5.6.3**
 2025/02/16
 1. 右クリックメニューを追加[bata] (index.htmlのみ)
