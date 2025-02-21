@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.6.5>
+### **ホームページ**<最新:5.6.7>
+[Ver.5.6.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver567)
 [Ver.5.6.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver565)
 [Ver.5.6.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver563)
 [Ver.5.6.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver560)
@@ -31,6 +32,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.6.7**
+2025/02/21
+1. ラングトンの蟻を追加
 ### **Ver.5.6.5**
 2025/02/18
 1. hexと0101がcss外れてたので変更
