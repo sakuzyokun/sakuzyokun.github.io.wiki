@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.6.7>
+### **ホームページ**<最新:5.6.8>
+[Ver.5.6.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver568)
 [Ver.5.6.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver567)
 [Ver.5.6.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver565)
 [Ver.5.6.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver563)
@@ -32,6 +33,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.6.8**
+2025/02/22
+1. 右クリックメニューの完成&加工[bata] (index.htmlのみ)
 ### **Ver.5.6.7**
 2025/02/21
 1. ラングトンの蟻を追加
