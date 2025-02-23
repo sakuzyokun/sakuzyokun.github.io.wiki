@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.6.8>
+### **ホームページ**<最新:5.7.0>
+[Ver.5.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver570)
 [Ver.5.6.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver568)
 [Ver.5.6.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver567)
 [Ver.5.6.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver565)
@@ -33,6 +34,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.7.0**
+2025/02/23
+1. 様々な変更と追加
 ### **Ver.5.6.8**
 2025/02/22
 1. 右クリックメニューの完成&加工[bata] (index.htmlのみ)
