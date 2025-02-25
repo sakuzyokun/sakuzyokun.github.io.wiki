@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.7.0>
+### **ホームページ**<最新:5.7.2>
+[Ver.5.7.2](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver572)
 [Ver.5.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver570)
 [Ver.5.6.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver568)
 [Ver.5.6.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver567)
@@ -34,6 +35,11 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.7.2**
+2025/02/25
+1. 文字化けホームページを修正
+2. 文字復元を追加
+3. その他追加や修正など
 ### **Ver.5.7.0**
 2025/02/23
 1. 様々な変更と追加
