@@ -29,7 +29,7 @@
 [Ver.1.5.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver560)
 [Ver.1.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150)
 ### **SAKUZYO-DOS**<最新:1.52>
-[Ver.1.50](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver152)
+[Ver.1.52](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver152)
 [Ver.1.50](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150-1)
 [Ver.1.45](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver145)
 ### **Minecraft JavaScriptEdition**<最新:1.1.0>
