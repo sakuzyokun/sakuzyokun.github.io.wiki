@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.7.2>
+### **ホームページ**<最新:5.7.5>
+[Ver.5.7.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver575)
 [Ver.5.7.2](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver572)
 [Ver.5.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver570)
 [Ver.5.6.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver568)
@@ -36,6 +37,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.7.5**
+2025/02/27
+1. biosなどを追加
+2. その他修正など
 ### **Ver.5.7.2**
 2025/02/25
 1. 文字化けホームページを修正
