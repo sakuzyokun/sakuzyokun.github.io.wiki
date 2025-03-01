@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.8.0>
+### **ホームページ**<最新:5.8.1>
+[Ver.5.8.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver581)
 [Ver.5.8.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver580)
 [Ver.5.7.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver575)
 [Ver.5.7.2](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver572)
@@ -38,7 +39,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
-### **Ver.5,8,0**
+### **Ver.5.8.1**
+2025/03/01
+1. 細かい修正
+### **Ver.5.8.0**
 2025/02/28
 1. Windows Vistaのガジェット風のものを追加
 （CPUメーターのメモリは動かないブラウザがあります。Chrome･Chromiumで動作確認済）
