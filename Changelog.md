@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.8.1>
+### **ホームページ**<最新:5.8.3>
+[Ver.5.8.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver583)
 [Ver.5.8.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver581)
 [Ver.5.8.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver580)
 [Ver.5.7.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver575)
@@ -39,6 +40,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.8.3**
+2023/03/04
+1. スライドショー（WinVisの再現）を追加
+2. 本日~ 終了と言うまでwindows98 PCエミュレーターを更新しまくります。不具合があるかもしれません
 ### **Ver.5.8.1**
 2025/03/01
 1. 細かい修正
