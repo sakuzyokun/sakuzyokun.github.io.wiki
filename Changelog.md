@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.8.5>
+### **ホームページ**<最新:5.8.7>
+[Ver.5.8.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver587)
 [Ver.5.8.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver585)
 [Ver.5.8.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver583)
 [Ver.5.8.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver581)
@@ -41,6 +42,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.8.7**
+2025/03/13
+1. windowsXP、Windows7の変更
 ### **Ver.5.8.5**
 2025/03/11
 1. InternetExplorerを追加
