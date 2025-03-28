@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.8.7>
+### **ホームページ**<最新:5.8.9>
+[Ver.5.8.9](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver589)
 [Ver.5.8.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver587)
 [Ver.5.8.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver585)
 [Ver.5.8.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver583)
@@ -43,6 +44,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.8.9**
+2025/03/28
+1. 細かな修正
 ### **Ver.5.8.7**
 2025/03/13
 1. windowsXP、Windows7の変更
