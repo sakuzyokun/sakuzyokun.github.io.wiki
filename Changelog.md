@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.9.1>
+### **ホームページ**<最新:5.9.2>
+[Ver.5.9.2](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver592)
 [Ver.5.9.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver591)
 [Ver.5.8.9](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver589)
 [Ver.5.8.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver587)
@@ -45,6 +46,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.9.2**
+2025/04/02
+1. OSにFPSとリフレッシュレートを追加・Linuxを追加
 ### **Ver.5.9.1**
 2025/04/01~
 1. 編集ソフトランチャーとその中身を追加
