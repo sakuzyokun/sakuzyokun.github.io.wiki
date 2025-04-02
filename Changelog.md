@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.8.9>
+### **ホームページ**<最新:5.9.1>
+[Ver.5.9.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver591)
 [Ver.5.8.9](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver589)
 [Ver.5.8.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver587)
 [Ver.5.8.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver585)
@@ -44,6 +45,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.9.1**
+2025/04/01~
+1. 編集ソフトランチャーとその中身を追加
 ### **Ver.5.8.9**
 2025/03/28
 1. 細かな修正
