@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.9.2>
+### **ホームページ**<最新:5.9.4>
+[Ver.5.9.4](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver594)
 [Ver.5.9.2](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver592)
 [Ver.5.9.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver591)
 [Ver.5.8.9](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver589)
@@ -46,6 +47,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.9.4**
+2025/04/06
+1. 10.cssと11.cssを追加
+使い方はREADMEか10もしくは11の公式htmlを見てください
 ### **Ver.5.9.2**
 2025/04/02
 1. OSにFPSとリフレッシュレートを追加・Linuxを追加
