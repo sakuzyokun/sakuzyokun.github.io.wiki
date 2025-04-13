@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:5.9.5>
+### **ホームページ**<最新:5.9.7>
+[Ver.5.9.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver597)
 [Ver.5.9.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver595)
 [Ver.5.9.4](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver594)
 [Ver.5.9.2](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver592)
@@ -48,6 +49,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.5.9.7**
+2025/04/13
+1. TXIを追加
 ### **Ver.5.9.5**
 2025/04/07
 1. Aqua.cssを追加
