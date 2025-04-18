@@ -1,6 +1,7 @@
 ## **目次**
-### **ホームページ**<最新:5.9.7>
-[Ver.5.9.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver597)
+### **ホームページ**<最新:6.0.0>
+[Ver.6.0.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver600)
+[Ver.5.9.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver597)
 [Ver.5.9.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver595)
 [Ver.5.9.4](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver594)
 [Ver.5.9.2](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver592)
@@ -49,6 +50,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.0.0**
+2025/04/19,04/20
+1. モバイル版を追加
+2. GFTを追加
 ### **Ver.5.9.7**
 2025/04/13~04/14
 1. TXIを追加・編集
