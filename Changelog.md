@@ -50,6 +50,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.0.1**
+2025/05/09
+1. コマンドプロンプトを少し改善
 ### **Ver.6.0.0**
 2025/04/19,04/20
 1. モバイル版を追加[bata] (index.htmlのみ)
