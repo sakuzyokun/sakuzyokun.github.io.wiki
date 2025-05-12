@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.0.1>
+### **ホームページ**<最新:6.0.4>
+[Ver.6.0.4](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver604)
 [Ver.6.0.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver601)
 [Ver.6.0.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver600)
 [Ver.5.9.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver597)
@@ -51,6 +52,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.0.4**
+2025/05/12
+1. データ変換を追加
+2. ジョーク系のhtmlを追加
 ### **Ver.6.0.1**
 2025/05/09
 1. コマンドプロンプトを少し改善
