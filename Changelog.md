@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.0.4>
+### **ホームページ**<最新:6.0.6>
+[Ver.6.0.6](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver606)
 [Ver.6.0.4](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver604)
 [Ver.6.0.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver601)
 [Ver.6.0.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver600)
@@ -52,6 +53,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.0.6**
+2025/05/18
+1. 画匠Webのアップデート
+2. その他微細な修正
 ### **Ver.6.0.4**
 2025/05/12
 1. データ変換を追加
