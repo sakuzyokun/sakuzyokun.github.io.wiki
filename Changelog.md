@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.0.6>
+### **ホームページ**<最新:6.0.7>
+[Ver.6.0.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver607)
 [Ver.6.0.6](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver606)
 [Ver.6.0.4](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver604)
 [Ver.6.0.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver601)
@@ -53,6 +54,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.0.7**
+2025/05/24
+1. OS.html に機能を追加
+2. アプリ配布のページを追加
 ### **Ver.6.0.6**
 2025/05/18
 1. 画匠Webのアップデート
