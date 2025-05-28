@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.0.7>
+### **ホームページ**<最新:6.0.9>
+[Ver.6.0.9](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver609)
 [Ver.6.0.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver607)
 [Ver.6.0.6](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver606)
 [Ver.6.0.4](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver604)
@@ -54,6 +55,10 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.0.9**
+2025/05/28
+1. レトロ風ページを追加
+2. 軽微な修正
 ### **Ver.6.0.7**
 2025/05/24~05/25
 1. OS.html に機能を追加
