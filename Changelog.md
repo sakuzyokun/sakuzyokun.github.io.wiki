@@ -48,7 +48,6 @@
 [Ver.5.0.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver500)
 [Ver.4.7.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver470)
 ### **Echo**<最新:1.5.5>
-[Ver.1.5.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver155)
 [Ver.1.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150)
 ### **SAKUZYO-DOS**<最新:1.55>
 [Ver.1.55](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver155-1)
