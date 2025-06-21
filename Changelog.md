@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.1.7>
+### **ホームページ**<最新:6.1.8>
+[Ver.6.1.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver618)
 [Ver.6.1.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver617)
 [Ver.6.1.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver615)
 [Ver.6.1.3](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver613)
@@ -59,6 +60,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.1.8**
+2025/06/21
+1. 軽微な修正
 ### **Ver.6.1.7**
 2025/06/18,06/19
 1. アプリインストーラー を追加
