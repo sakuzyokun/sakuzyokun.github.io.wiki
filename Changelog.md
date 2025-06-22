@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.1.8>
+### **ホームページ**<最新:6.1.9>
+[Ver.6.1.9](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver619)
 [Ver.6.1.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver618)
 [Ver.6.1.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver617)
 [Ver.6.1.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver615)
@@ -60,6 +61,13 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.1.9**
+2025/06/22
+1. LiteExplorerのページを変更
+- 最新の1.10に対応させました
+    
+2. Sakuzyokun application Installer を変更
+- LiteExplorerの最新バージョンに対応させるため、URLを変更しました
 ### **Ver.6.1.8**
 2025/06/21
 1. 軽微な修正
