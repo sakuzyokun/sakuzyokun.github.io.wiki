@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.1.9>
+### **ホームページ**<最新:6.2.1>
+[Ver.6.2.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver621)
 [Ver.6.1.9](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver619)
 [Ver.6.1.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver618)
 [Ver.6.1.7](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver617)
@@ -61,6 +62,12 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.2.1**
+2025/07 ~ 07/09
+1. 軽微な修正
+2. BSoDジェネレーターを追加しました
+- URLをコピーすると共有できます
+- 追加してほしい機能などあれば[issues](https://github.com/sakuzyokun/sakuzyokun.github.io/issues)に書き込んでください
 ### **Ver.6.1.9**
 2025/06/22
 1. LiteExplorerのページを変更
