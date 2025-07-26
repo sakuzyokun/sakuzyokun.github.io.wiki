@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.2.1>
+### **ホームページ**<最新:6.2.5>
+[Ver.6.2.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver625)
 [Ver.6.2.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver621)
 [Ver.6.1.9](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver619)
 [Ver.6.1.8](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver618)
@@ -62,6 +63,11 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.2.5**
+2025/07/10 ~ 07/26
+1. 軽微な修正
+2. APIキーを使用しているページのサービスを終了しました。（天気予報・ドル変換ページ）
+3. 伝言板の追加
 ### **Ver.6.2.1**
 2025/07 ~ 07/09
 1. 軽微な修正
