@@ -56,8 +56,8 @@
 ### **Echo**<最新:1.5.5>
 [Ver.1.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150)
 ### **SAKUZYO-DOS**<最新:1.55>
-[Ver.1.55](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver155-1)
-[Ver.1.52](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver155)
+[Ver.1.56](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver156)
+[Ver.1.55](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver155)
 [Ver.1.52](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver152)
 [Ver.1.50](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver150-1)
 [Ver.1.45](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver145)
@@ -283,6 +283,11 @@
 botに「モード変更」、「モード」、「mo-dohenkou」、「mo-dohennkou」、「mo-do」、「mode」、「modechange」と言うとモードを変更
 ***
 ## **SAKUZYO-DOS**
+### **Ver.1.56**
+2025/11/02
+1. 一部修正
+2. ``sedit``を追加
+3. ``dir``の修正
 ### **Ver.1.55**
 2025/03/22
 1. 機能を追加（テキストエディタなど）
