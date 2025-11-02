@@ -1,5 +1,6 @@
 ## **目次**
-### **ホームページ**<最新:6.5.0>
+### **ホームページ**<最新:6.6.0>
+[Ver.6.6.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver660)
 [Ver.6.5.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver650)
 [Ver.6.2.5](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver625)
 [Ver.6.2.1](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver621)
@@ -64,6 +65,9 @@
 [Ver.1.1.0](https://github.com/sakuzyokun/sakuzyokun.github.io/wiki/Changelog#ver110)
 ***
 ## **ホームページ**
+### **Ver.6.6.0**
+2025/10/03 ~ 11/02
+1. 様々な機能追加と修正
 ### **Ver.6.5.0**
 2025/07/27 ~ 10/02
 1. いろいろな修正&追加を行いました
